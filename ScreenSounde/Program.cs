@@ -24,6 +24,8 @@ void exibirOpcoesDoMenu()
     Console.Write("\nDigite a sua opção: ");
     string opcaoEscolhida = Console.ReadLine()!;
     int opcaoLida = Convert.ToInt32(opcaoEscolhida);
+
+    Console.WriteLine();
 }
 
 boasVindas();
