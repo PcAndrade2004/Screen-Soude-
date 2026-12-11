@@ -28,7 +28,8 @@ void exibirOpcoesDoMenu()
     switch (opcaoLida)
     {
         case 1:
-            Console.WriteLine("Opção escolhida foi a número 1");
+            ResgitrarBanda();
+           
             break;
 
         case 2:
@@ -58,6 +59,18 @@ void exibirOpcoesDoMenu()
         
         boasVindas();
         Console.WriteLine(mensagemDeBoasVindas);
-exibirOpcoesDoMenu();
+        exibirOpcoesDoMenu();
+
+
+//Criando o menu de opções 
+void ResgitrarBanda ()
+{
+    Console.Clear();
+    Console.WriteLine("\n==== Registro de Banda ====");
+    Console.Write("Digite o nome da banda para registro: ");
+    string nomeBanda = Console.ReadLine()!;
+    Console.WriteLine($" Banda {nomeBanda} foi registrada com sucesso!");
+    Thread.Sleep(2000);
+}   
 
 Console.ReadKey();
