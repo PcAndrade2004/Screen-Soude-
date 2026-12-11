@@ -19,17 +19,45 @@ void exibirOpcoesDoMenu()
     Console.WriteLine("Digite 2 para listar uma banda");
     Console.WriteLine("Digite 3 para avaliar uma banda");
     Console.WriteLine("Digite 4 para exibir a média de uma banda");
-    Console.WriteLine("Digite -1 para sair");
+    Console.WriteLine("Digite 0 para sair");
 
     Console.Write("\nDigite a sua opção: ");
     string opcaoEscolhida = Console.ReadLine()!;
     int opcaoLida = Convert.ToInt32(opcaoEscolhida);
 
-    Console.WriteLine();
-}
+    switch (opcaoLida)
+    {
+        case 1:
+            Console.WriteLine("Opção escolhida foi a número 1");
+            break;
 
-boasVindas();
-Console.WriteLine(mensagemDeBoasVindas);
+        case 2:
+            Console.WriteLine("Opção escolhida foi a número 2");
+            break;
+
+        case 3:
+            Console.WriteLine("Opção escolhida foi a número 3");
+            break;
+
+        case 4:
+            Console.WriteLine("Opção escolhida foi a número 4");
+            break;
+
+        case 0:
+            Environment.Exit(9);
+            Console.WriteLine("Sair");
+            break;
+
+        default:
+                    Console.WriteLine("Opção Inválida");
+            break;
+        
+                
+            }
+        }
+        
+        boasVindas();
+        Console.WriteLine(mensagemDeBoasVindas);
 exibirOpcoesDoMenu();
 
 Console.ReadKey();
