@@ -1,5 +1,7 @@
 string mensagemDeBoasVindas = "\nBoas Vindas ao Screen Sound";
 
+List<string> bandas = new List<string>();
+
 //criando uma função que isola nosso código
 void boasVindas()
 {
@@ -29,7 +31,8 @@ void exibirOpcoesDoMenu()
     {
         case 1:
             ResgitrarBanda();
-           
+            Console.Clear();
+            exibirOpcoesDoMenu();
             break;
 
         case 2:
@@ -69,6 +72,7 @@ void ResgitrarBanda ()
     Console.WriteLine("\n==== Registro de Banda ====");
     Console.Write("Digite o nome da banda para registro: ");
     string nomeBanda = Console.ReadLine()!;
+    bandas.Add(nomeBanda); 
     Console.WriteLine($" Banda {nomeBanda} foi registrada com sucesso!");
     Thread.Sleep(2000);
 }   
