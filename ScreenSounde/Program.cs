@@ -98,7 +98,6 @@ void listarBandasResgistradas()
 
 void ExibirTituloDaOpcao(string texto)
 {
-
     // Criando um função que formata o nosso titulo
     int quantidadeLetras = texto.Length;
     string asteriscos = string.Empty.PadLeft(quantidadeLetras, '*');
