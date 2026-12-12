@@ -73,7 +73,7 @@ void exibirOpcoesDoMenu()
 void ResgitrarBanda ()
 {
     Console.Clear();
-    Console.WriteLine("\n==== Registro de Banda ====");
+    ExibirTituloDaOpcao("Registro de bandas");
     Console.Write("Digite o nome da banda para registro: ");
     string nomeBanda = Console.ReadLine()!;
     bandas.Add(nomeBanda);
@@ -86,9 +86,7 @@ void ResgitrarBanda ()
 void listarBandasResgistradas()
 {
     Console.Clear();
-    Console.WriteLine("**************************");
-    Console.WriteLine("Exibindo bandas registradas");
-    Console.WriteLine("**************************\n");
+    ExibirTituloDaOpcao("Exibindo lista de bandas");
     foreach (var banda in bandas)
     {
         Console.WriteLine($"Banda: {banda}");
@@ -97,5 +95,19 @@ void listarBandasResgistradas()
     Console.ReadKey();
    
 }
+
+void ExibirTituloDaOpcao(string texto)
+{
+
+    // Criando um função que formata o nosso titulo
+    int quantidadeLetras = texto.Length;
+    string asteriscos = string.Empty.PadLeft(quantidadeLetras, '*');
+    Console.WriteLine(asteriscos);
+    Console.WriteLine(texto);
+    Console.WriteLine(asteriscos + "\n");
+}
+
+
+
         
-        Console.ReadKey();
+Console.ReadKey();
