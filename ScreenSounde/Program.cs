@@ -77,9 +77,9 @@ void ResgitrarBanda ()
     Console.Write("Digite o nome da banda para registro: ");
     string nomeBanda = Console.ReadLine()!;
     bandas.Add(nomeBanda);
-    Console.Clear();
     Console.WriteLine($"Banda {nomeBanda} foi registrada com sucesso!");
     Thread.Sleep(2000);
+    Console.Clear();
 }   
 
 
