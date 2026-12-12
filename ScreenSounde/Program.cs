@@ -1,3 +1,5 @@
+using System.Threading.Channels;
+
 string mensagemDeBoasVindas = "\nBoas Vindas ao Screen Sound";
 
 List<string> bandas = new List<string>();
@@ -36,7 +38,9 @@ void exibirOpcoesDoMenu()
             break;
 
         case 2:
-            Console.WriteLine("Opção escolhida foi a número 2");
+            listarBandasResgistradas();
+            Console.Clear();
+            exibirOpcoesDoMenu();
             break;
 
         case 3:
@@ -72,9 +76,26 @@ void ResgitrarBanda ()
     Console.WriteLine("\n==== Registro de Banda ====");
     Console.Write("Digite o nome da banda para registro: ");
     string nomeBanda = Console.ReadLine()!;
-    bandas.Add(nomeBanda); 
-    Console.WriteLine($" Banda {nomeBanda} foi registrada com sucesso!");
+    bandas.Add(nomeBanda);
+    Console.Clear();
+    Console.WriteLine($"Banda {nomeBanda} foi registrada com sucesso!");
     Thread.Sleep(2000);
 }   
 
-Console.ReadKey();
+
+void listarBandasResgistradas()
+{
+    Console.Clear();
+    Console.WriteLine("**************************");
+    Console.WriteLine("Exibindo bandas registradas");
+    Console.WriteLine("**************************\n");
+    foreach (var banda in bandas)
+    {
+        Console.WriteLine($"Banda: {banda}");
+    }
+    Console.WriteLine("\nDigite uma tecla para voltar para o menu anterior");
+    Console.ReadKey();
+   
+}
+        
+        Console.ReadKey();
