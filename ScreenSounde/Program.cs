@@ -2,7 +2,10 @@ using System.Threading.Channels;
 
 string mensagemDeBoasVindas = "\nBoas Vindas ao Screen Sound";
 
-List<string> bandas = new List<string>();
+//List<string> bandas = new List<string>();
+
+//Criando o dicionário de Bandas
+Dictionary<string, List<int>> bandasRegistradas = new Dictionary<string, List<int>>();
 
 //criando uma função que isola nosso código
 void boasVindas()
@@ -105,6 +108,8 @@ void ExibirTituloDaOpcao(string texto)
     Console.WriteLine(texto);
     Console.WriteLine(asteriscos + "\n");
 }
+
+
 
 
 
