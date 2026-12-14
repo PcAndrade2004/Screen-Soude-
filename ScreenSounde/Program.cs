@@ -49,7 +49,7 @@ void exibirOpcoesDoMenu()
             break;
 
         case 3:
-            Console.WriteLine("Opção escolhida foi a número 3");
+            AvaliarBanda();
             break;
 
         case 4:
@@ -109,6 +109,33 @@ void ExibirTituloDaOpcao(string texto)
     Console.WriteLine(asteriscos);
     Console.WriteLine(texto);
     Console.WriteLine(asteriscos + "\n");
+}
+
+void AvaliarBanda()
+{
+    // digite qual banda você quer avaliar 
+    Console.WriteLine("Qual banda você quer avaliar? ");
+    string nomeBanda = Console.ReadLine()!;
+
+    // verificar se a banda já existe no dicionário e atribuir uma nota 
+    // Senã, voltar para o Menu princípal
+    if (bandasRegistradas.ContainsKey(nomeBanda))
+    {
+
+        Console.WriteLine($"Banda Econtrada {nomeBanda}");
+
+    }else
+    {
+
+        Console.WriteLine($"A banda {nomeBanda} não foi encontrado! ");
+        Console.ReadKey();
+        exibirOpcoesDoMenu();
+        
+    }
+    
+
+    Console.Clear();
+    ExibirTituloDaOpcao("Avaliar Banda");
 }
 
 
