@@ -6,6 +6,8 @@ string mensagemDeBoasVindas = "\nBoas Vindas ao Screen Sound";
 
 //Criando o dicionário de Bandas
 Dictionary<string, List<int>> bandasRegistradas = new Dictionary<string, List<int>>();
+bandasRegistradas.Add("Calipso", new List<int> {10, 8, 6});
+bandasRegistradas.Add("Link Park", new List<int> {2, 9, 3});
 
 //criando uma função que isola nosso código
 void boasVindas()
@@ -90,9 +92,9 @@ void listarBandasResgistradas()
 {
     Console.Clear();
     ExibirTituloDaOpcao("Exibindo lista de bandas");
-    foreach (var banda in bandas)
+    foreach (var banda in bandasRegistradas)
     {
-        Console.WriteLine($"Banda: {banda}");
+        Console.WriteLine($"Banda: {banda.Key}");
     }
     Console.WriteLine("\nDigite uma tecla para voltar para o menu anterior");
     Console.ReadKey();
