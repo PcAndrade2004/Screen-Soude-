@@ -123,7 +123,7 @@ void AvaliarBanda()
     {
         Console.Clear();
         ExibirTituloDaOpcao("Avaliar Banda");
-        Console.Write($"\\nQual a nota que a banda {nomeBanda} merece? ");
+        Console.Write($"\\n Qual a nota que a banda {nomeBanda} merece? ");
         int nota = int.Parse(Console.ReadLine()!);
         bandasRegistradas[nomeBanda].Add(nota);
         Console.WriteLine($"A nota {nota} foi registrada com sucesso para a banda {nomeBanda}");
@@ -133,12 +133,10 @@ void AvaliarBanda()
     }
     else
     {
-
         Console.WriteLine($"A banda {nomeBanda} não foi encontrado! ");
         Console.ReadKey();
         Console.Clear();
         exibirOpcoesDoMenu();
-        
     }
     
 }
