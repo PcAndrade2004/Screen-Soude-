@@ -121,21 +121,26 @@ void AvaliarBanda()
     // Senã, voltar para o Menu princípal
     if (bandasRegistradas.ContainsKey(nomeBanda))
     {
-
-        Console.WriteLine($"Banda Econtrada {nomeBanda}");
-
-    }else
+        Console.Clear();
+        ExibirTituloDaOpcao("Avaliar Banda");
+        Console.Write($"\\nQual a nota que a banda {nomeBanda} merece? ");
+        int nota = int.Parse(Console.ReadLine()!);
+        bandasRegistradas[nomeBanda].Add(nota);
+        Console.WriteLine($"A nota {nota} foi registrada com sucesso para a banda {nomeBanda}");
+        Thread.Sleep(2000);
+        Console.Clear();
+        exibirOpcoesDoMenu();
+    }
+    else
     {
 
         Console.WriteLine($"A banda {nomeBanda} não foi encontrado! ");
         Console.ReadKey();
+        Console.Clear();
         exibirOpcoesDoMenu();
         
     }
     
-
-    Console.Clear();
-    ExibirTituloDaOpcao("Avaliar Banda");
 }
 
 
