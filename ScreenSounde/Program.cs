@@ -148,23 +148,23 @@ void mediaBanda()
     ExibirTituloDaOpcao("Exibir média e calculando");
 
     Console.Write("Digite o nome da banda: ");
-    string bandaMedia = Console.ReadLine()!;
+    string nomeDaBanda = Console.ReadLine()!;
 
     
-    if (bandasRegistradas.ContainsKey(bandaMedia))
+    if (bandasRegistradas.ContainsKey(nomeDaBanda))
     {
 
         double soma = 0;
   
-        foreach (var nota in bandasRegistradas[bandaMedia])
+        foreach (var nota in bandasRegistradas[nomeDaBanda])
         {
             soma += nota;
         }
 
-        var mediaBanda = soma / bandasRegistradas[bandaMedia].Count;
+        var mediaBanda = soma / bandasRegistradas[nomeDaBanda].Count;
         var decimalNumber = mediaBanda;
 
-        Console.WriteLine($"A media da banda {bandaMedia} é de {decimalNumber}");
+        Console.WriteLine($"A media da banda {nomeDaBanda} é de {decimalNumber}");
     }
     else
     {
