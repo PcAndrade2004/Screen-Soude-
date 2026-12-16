@@ -7,7 +7,7 @@ string mensagemDeBoasVindas = "\nBoas Vindas ao Screen Sound";
 //Criando o dicionário de Bandas
 Dictionary<string, List<int>> bandasRegistradas = new Dictionary<string, List<int>>();
 bandasRegistradas.Add("Calipso", new List<int> {10, 8, 6});
-bandasRegistradas.Add("Link Park", new List<int> {2, 9, 3});
+bandasRegistradas.Add("Teste", new List<int> {7, 8});
 
 //criando uma função que isola nosso código
 void boasVindas()
@@ -53,7 +53,7 @@ void exibirOpcoesDoMenu()
             break;
 
         case 4:
-            Console.WriteLine("Opção escolhida foi a número 4");
+            mediaBanda();
             break;
 
         case 0:
@@ -141,9 +141,41 @@ void AvaliarBanda()
     
 }
 
+//Criar uma função que exibe e calcular a média das bandas
+void mediaBanda()
+{
+    Console.Clear();
+    ExibirTituloDaOpcao("Exibir média e calculando");
+
+    Console.Write("Digite o nome da banda: ");
+    string bandaMedia = Console.ReadLine()!;
+
+    
+    if (bandasRegistradas.ContainsKey(bandaMedia))
+    {
+
+        double soma = 0;
+  
+        foreach (var nota in bandasRegistradas[bandaMedia])
+        {
+            soma += nota;
+        }
+
+        var mediaBanda = soma / bandasRegistradas[bandaMedia].Count;
+        var decimalNumber = mediaBanda;
+
+        Console.WriteLine($"A media da banda {bandaMedia} é de {decimalNumber}");
+    }
+    else
+    {
+        Console.WriteLine("Banda não encontrada!");
+    }
 
 
+}
+// Limpar o console com (Console.Clear()) 
+// Exibir o titulo da opção 
+//Perguntar o nome da banda que deseja ver a media
+// verificar se a banda existe, se sim, calcular a media das bandas com base na quantidade de notas
 
-
-        
 Console.ReadKey();
